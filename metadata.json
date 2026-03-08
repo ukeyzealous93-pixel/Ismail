@@ -1,0 +1,8 @@
+{
+  "name": "BlueMirror",
+  "description": "High-performance Android-to-Android screen mirroring using WebRTC technology.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
